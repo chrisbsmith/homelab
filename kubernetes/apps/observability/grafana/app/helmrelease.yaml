@@ -92,7 +92,7 @@ spec:
         gatus:
           # renovate: depName="Gatus / Overview"
           gnetId: 25874
-          revision: 3
+          revision: 4
           datasource:
             - { name: DS_PROMETHEUS, value: Prometheus }
         kubernetes-api-server:
